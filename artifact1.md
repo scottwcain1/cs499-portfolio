@@ -9,26 +9,10 @@ layout: default
 This artifact represents my work in **Software Design and Engineering**. The original version was a C++ encryption utility that performed a basic XOR transformation on user data. While functional, the code was written in a flat, procedural style and lacked the structure, safety, and maintainability expected in professional software development. This enhancement demonstrates my ability to refactor legacy code, apply object‑oriented design principles, and implement secure, reliable error handling.
 
 ## Original Artifact
-The original artifact can be found here:  
-**[Link to original folder]**
-
-The initial version included:
-- A single procedural file  
-- Hardcoded strings and keys  
-- Assert‑based error handling  
-- Stubbed file I/O functions that returned placeholder values  
-- No modularity or separation of concerns  
+[Original C++ Encryption Utility](https://github.com/scottwcain1/cs499-portfolio/tree/main/artifact1_software-design/original)
 
 ## Enhanced Artifact
-The enhanced version can be found here:  
-**[Link to enhanced folder]**
-
-The improved version includes:
-- A full **Encryptor class** with encapsulated logic  
-- Real file I/O for reading and writing encrypted data  
-- Robust **try/catch exception handling**  
-- Input validation and safer error messages  
-- Cleaner structure and improved maintainability  
+[Enhanced C++ Encryption Utility](https://github.com/scottwcain1/cs499-portfolio/tree/main/artifact1_software-design/enhanced)
 
 ## Enhancement Summary
 The goal of this enhancement was to transform a simple procedural script into a professional‑grade software component. I focused on improving:
@@ -39,7 +23,7 @@ The goal of this enhancement was to transform a simple procedural script into a 
 
 ## What I Improved
 
-### **1. Procedural Code → Object‑Oriented Design**
+### 1. Procedural Code → Object‑Oriented Design
 **Weakness:**  
 The original code stored all logic in the main function and a single helper function, making it difficult to extend or maintain.
 
@@ -48,7 +32,7 @@ I created an `Encryptor` class that encapsulates the encryption key, data, and a
 
 ---
 
-### **2. Assert Statements → Exception Handling**
+### 2. Assert Statements → Exception Handling
 **Weakness:**  
 The program relied on `assert()` for validation. If something went wrong, the program crashed immediately with no explanation.
 
@@ -57,7 +41,7 @@ I replaced asserts with structured `try/catch` blocks and meaningful error messa
 
 ---
 
-### **3. Stubbed File Functions → Real File I/O**
+### 3. Stubbed File Functions → Real File I/O
 **Weakness:**  
 The original `read_file()` and `save_data_file()` functions returned hardcoded strings and did not interact with the file system.
 
@@ -66,7 +50,7 @@ I implemented full file reading and writing using standard C++ file streams. The
 
 ---
 
-### **4. Hardcoded Values → Configurable Inputs**
+### 4. Hardcoded Values → Configurable Inputs
 **Weakness:**  
 The original artifact used hardcoded strings and keys, limiting usability and flexibility.
 
@@ -75,16 +59,16 @@ I added support for user‑provided file paths and dynamic keys, making the tool
 
 ---
 
-## CS Program Outcomes Demonstrated
+## Skills Demonstrated
 
-### **Outcome 1 — Software Engineering and Design**
-Refactoring into an object‑oriented structure demonstrates my ability to design modular, maintainable software.
+### Software Engineering & Code Quality
+This enhancement shows my ability to take legacy procedural code and refactor it into a clean, modular, object‑oriented design. The new structure is easier to maintain, extend, and test, which reflects real‑world engineering expectations.
 
-### **Outcome 4 — Security**
-Replacing asserts with exception handling and removing hardcoded values improves the safety and reliability of the application.
+### Secure Coding Practices
+By replacing unsafe `assert` statements, removing hardcoded values, and implementing proper exception handling, I improved the reliability and safety of the application. These changes demonstrate my understanding of defensive programming and secure software development.
 
-### **Outcome 5 — Professional Communication**
-Documenting the code, structuring the class, and presenting the enhancement clearly shows my ability to communicate technical decisions effectively.
+### Technical Communication & Documentation
+The enhanced version includes clearer structure, better naming conventions, and meaningful documentation. Presenting the enhancement in a structured narrative also demonstrates my ability to communicate technical decisions in a professional and understandable way.
 
 ## Professional Impact
 This enhancement shows that I can take an existing piece of code, analyze its weaknesses, and transform it into a secure, maintainable, and professional‑quality software component. These are the same skills required in real‑world engineering environments, where legacy code must often be refactored to meet modern standards.
