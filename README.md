@@ -26,4 +26,4 @@ Artifacts:
 ### 3. Professional Self‑Assessment
 A summary of my technical strengths, growth throughout the program, and how my enhancements demonstrate readiness for the field.
 
-## 📂 Repository Structure
+##  Repository Structure
