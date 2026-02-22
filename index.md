@@ -1,9 +1,9 @@
 ---
-title: Professional Self‑Assessment
+title: Professional Self-Assessment
 layout: default
 ---
 
-# Professional Self‑Assessment
+# Professional Self-Assessment
 
 My academic journey through the Computer Science program has strengthened my technical abilities, sharpened my problem‑solving skills, and prepared me to contribute meaningfully as a software engineer. Throughout this program, I have developed and refined competencies in software design, algorithms, data structures, databases, security, and full‑stack development. These experiences have shaped my ability to think critically, build reliable systems, and approach challenges with a structured, engineering‑focused mindset.
 
@@ -26,3 +26,11 @@ Beyond technical skills, this program strengthened my communication, documentati
 My capstone project brings together the knowledge and experience I gained throughout the program. I selected artifacts that demonstrate my strengths in software engineering, full‑stack development, and secure coding. Each enhancement showcases my ability to analyze existing code, identify weaknesses, and implement meaningful improvements that increase functionality, performance, and maintainability.
 
 This portfolio represents not only the work I completed, but the engineer I have become—capable, adaptable, and ready to contribute to the field of software development.
+
+---
+
+# Portfolio Artifacts
+
+- [Artifact 1 — Software Engineering](Artifact1.md)  
+- [Artifact 2 — Algorithms & Data Structures](Artifact2.md)  
+- [Artifact 3 — Security](Artifact3.md)
