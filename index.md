@@ -1,9 +1,9 @@
 ---
-title: "Professional Self-Assessment"
+title: Professional Self‑Assessment
 layout: default
 ---
 
-# Professional Self-Assessment
+# Professional Self‑Assessment
 
 My academic journey through the Computer Science program has strengthened my technical abilities, sharpened my problem‑solving skills, and prepared me to contribute meaningfully as a software engineer. Throughout this program, I have developed and refined competencies in software design, algorithms, data structures, databases, security, and full‑stack development. These experiences have shaped my ability to think critically, build reliable systems, and approach challenges with a structured, engineering‑focused mindset.
 
