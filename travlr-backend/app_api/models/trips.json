@@ -1,0 +1,42 @@
+[
+  {
+    "code": "GALR210519",
+    "name": "Galleon Run",
+    "length": "5 days",
+    "start": "2021-05-19T08:00:00Z",
+    "resort": "Emerald Bay, 3 stars",
+    "perPerson": "799.00",
+    "image": "reef1.jpg",
+    "description": "<p>Galleon Run is a fast-paced adventure.</p>"
+  },
+  {
+    "code": "SKVY210620",
+    "name": "Skysail Voyage",
+    "length": "7 days",
+    "start": "2021-06-20T08:00:00Z",
+    "resort": "Cloud Nine, 4 stars",
+    "perPerson": "1199.00",
+    "image": "reef2.jpg",
+    "description": "<p>Enjoy the heights of the Skysail Voyage.</p>"
+  },
+  {
+    "code": "ISLW210721",
+    "name": "Island Wanderer",
+    "length": "3 days",
+    "start": "2021-07-21T08:00:00Z",
+    "resort": "Sandy Shores, 5 stars",
+    "perPerson": "599.00",
+    "image": "reef3.jpg",
+    "description": "<p>Relax and wander through the beautiful islands.</p>"
+  },
+  {
+    "code": "SCOTT26",
+    "name": "Scott's Milestone Getaway",
+    "length": "6 days",
+    "start": "2026-06-15T08:00:00Z",
+    "resort": "Full Stack Sands, 5 stars",
+    "perPerson": "1499.00",
+    "image": "reef1.jpg",
+    "description": "<p>This is a unique trip added by Scott Cain to demonstrate database seeding and API retrieval for Milestone Two.</p>"
+  }
+]

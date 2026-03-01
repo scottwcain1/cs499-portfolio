@@ -1,0 +1,14 @@
+<<h1>{{title}}</h1>
+
+<div class="trips">
+  {{#each trips}}
+    <div class="trip">
+      <h2>{{this.title}}</h2>
+      <p>{{this.description}}</p>
+
+      {{#if this.image}}
+        <img src="/images/{{this.image}}" alt="{{this.title}}">
+      {{/if}}
+    </div>
+  {{/each}}
+</div>
